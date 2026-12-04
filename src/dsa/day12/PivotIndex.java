@@ -31,4 +31,4 @@ public class PivotIndex {
 
         System.out.println("Pivot Index: " + pivotIndex(nums));
     }
-}git commit -m "Solved Find Pivot Index using prefix sums"
+}
