@@ -1,5 +1,5 @@
 
-package dsa.day19;
+package dsa.day12;
 
 public class SetMatrixZeroes {
 
